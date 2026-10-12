@@ -75,7 +75,7 @@ date_format = "2 Jan 2006"
   url = ""
   certificate_url = ""
   date_start = "2025-04-14"
-  date_end = "2023-04-18"
+  date_end = "2025-04-18"
   description = "Organized with Loredano Pollegioni, Daniela Ubiali, Andrea Vezzulli, together with the Lake Como School of Advanced Studies."
 
 [[item]]
