@@ -3,7 +3,7 @@
 {{- $taxonomy := "authors" }}
 {{ if .Param $taxonomy }}
   {{ $link_authors := site.Params.link_authors | default true }}
-{{ $maxAuthors := 5 }}
+{{ $maxAuthors := 15 }}
 {{ $authors := .GetTerms $taxonomy }}
 {{ range $index, $value := (first $maxAuthors $authors) }}
     {{- /* Highlight the author's name? */ -}}
