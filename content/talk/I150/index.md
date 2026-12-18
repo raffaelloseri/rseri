@@ -29,7 +29,7 @@ summary: "International conference"
 tags:
 - Econometrics
 - Statistics
-title: "Data-driven Identification and Estimation of DSGE Models by Non-Gaussianity"
+title: "Data-driven identification and estimation of DSGE models by non-Gaussianity"
 url_code: ""
 url_pdf: ""
 url_slides: ""

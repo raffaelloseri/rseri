@@ -1,5 +1,5 @@
 ---
-abstract: ""
+abstract: "The Analytic Hierarchy Process (Saaty 1977) is a decision-making procedure for establishing priorities in multi-criteria decision making. Underlying the AHP is the theory of ratio-scale measures developed by psychophysics Stevens (1951) in the middle of the last century. It is however well-known that Stevens' original model was flawed in various respects. We reconsider the AHP in light of the modern theory of measurement based on so called separable representations (Narens 1996). We provide various theoretical and empirical results on the extent to which the AHP is robust to the modern theory of psychological measurement."
 all_day: true
 authors:
 - Michele Bernasconi
@@ -29,7 +29,7 @@ tags:
 - Statistics
 - Mathematical psychology
 - Experimental economics
-title: "Psychological distortions in multiple-criteria decision making"
+title: "The Analytic Hierarchy Process and the Theory of Measurement"
 url_code: ""
 url_pdf: ""
 url_slides: ""

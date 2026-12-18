@@ -27,7 +27,7 @@ slides: ""
 summary: "International conference"
 tags:
 - Philosophy
-title: "Model Trustworthiness and Modeler Responsibility in Economic Agent-Based Modeling practices: a Meta-Analytical approach"
+title: "Model Trustworthiness and Modeler Responsibility in Economic Agent-Based Modeling Practices: a Meta-Analytical Approach"
 url_code: ""
 url_pdf: ""
 url_slides: ""

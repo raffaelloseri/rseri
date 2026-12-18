@@ -26,7 +26,7 @@ slides: ""
 summary: "International conference"
 tags:
 - Statistics
-title: "Estimation in Discrete Parameter Models"
+title: "Estimation in discrete parameter models"
 url_code: ""
 url_pdf: ""
 url_slides: ""

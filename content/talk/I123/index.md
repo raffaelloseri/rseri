@@ -26,7 +26,7 @@ slides: ""
 summary: "International conference"
 tags:
 - Organizational behavior
-title: "Calculating the number of runs per condition in Agent-Based Modeling. An application of statistical power analysis"
+title: "Calculating the number of runs per condition in agent-based modelling. An application of statistical power analysis"
 url_code: ""
 url_pdf: ""
 url_slides: ""

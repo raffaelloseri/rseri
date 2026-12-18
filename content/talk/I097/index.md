@@ -28,7 +28,7 @@ summary: "International conference"
 tags:
 - Mathematical psychology
 - Experimental economics
-title: "Separable representations for monetary amounts"
+title: "Separable Representations for Monetary Amounts"
 url_code: ""
 url_pdf: ""
 url_slides: ""

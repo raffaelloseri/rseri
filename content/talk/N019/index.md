@@ -29,7 +29,7 @@ tags:
 - Statistics
 - Mathematical psychology
 - Experimental economics
-title: "Measurement by subjective estimation: testing for separable representations"
+title: "Measurement by Subjective Estimation: Testing for Separable Representations"
 url_code: ""
 url_pdf: ""
 url_slides: ""

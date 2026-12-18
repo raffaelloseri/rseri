@@ -26,7 +26,7 @@ slides: ""
 summary: "International conference"
 tags:
 - Numerical analysis
-title: "Computing Weighted Chi-square Distributions and Related Quantities"
+title: "Computing weighted chi-square distributions and related quantities"
 url_code: ""
 url_pdf: ""
 url_slides: ""

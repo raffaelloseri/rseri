@@ -1,5 +1,5 @@
 ---
-abstract: ""
+abstract: "We propose a general statistical framework for psychophysical experiments. The answer of a subject depends on the stimuli through an unknown function $f$. $f$ is customarily studied in an experiment in which $J$ subjects are gathered, the same $I$ questions are proposed to each individual who provides a set of $I$ responses. This rises the point whether a large $J$ or $I$ is more important for the design of an experiment. We propose an estimator of $f$ and consider several cases in detail. Properties of tests and model selection are also considered."
 all_day: true
 authors:
 - Michele Bernasconi
@@ -29,7 +29,7 @@ tags:
 - Statistics
 - Mathematical psychology
 - Experimental economics
-title: "A statistical theory of estimation in economic experiments"
+title: "A statistical theory of estimation in psychophysical experiments"
 url_code: ""
 url_pdf: ""
 url_slides: ""

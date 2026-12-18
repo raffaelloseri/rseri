@@ -27,7 +27,7 @@ slides: ""
 summary: "International conference"
 tags:
 - Philosophy
-title: "Computer Simulations as Iterated Analogies: a viable framework for the epistemology of simulation in the social sciences"
+title: "Computer simulations as iterated analogies: A viable framework for the epistemology of simulation in the social sciences"
 url_code: ""
 url_pdf: ""
 url_slides: ""

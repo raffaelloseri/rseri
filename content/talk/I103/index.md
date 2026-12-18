@@ -26,7 +26,7 @@ slides: ""
 summary: "International conference"
 tags:
 - Statistics
-title: "Asymptotic properties of growth rates"
+title: "Asymptotic Properties of Growth Rates"
 url_code: ""
 url_pdf: ""
 url_slides: ""

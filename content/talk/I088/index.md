@@ -27,7 +27,7 @@ summary: "International conference"
 tags:
 - Numerical analysis
 - Harmonic analysis
-title: "Comparison of quadrature rules for the Wielandt-Nyström method with statistical applications"
+title: "Comparison of Quadrature Rules for the Wielandt-Nyström Method with Statistical Applications"
 url_code: ""
 url_pdf: ""
 url_slides: ""

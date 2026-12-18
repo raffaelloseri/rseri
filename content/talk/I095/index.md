@@ -27,7 +27,7 @@ summary: "International conference"
 tags:
 - Insurance theory
 - Statistics
-title: "A comparison of approximations for compound Poisson processes"
+title: "Comparison of Approximations for Compound Poisson Processes"
 url_code: ""
 url_pdf: ""
 url_slides: ""

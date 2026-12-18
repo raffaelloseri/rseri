@@ -27,7 +27,7 @@ slides: ""
 summary: "National conference"
 tags:
 - Industrial economics
-title: "Measurement by subjective estimation: testing for separable representations"
+title: "The Diffusion of Complementary Technologies: an Empirical Test"
 url_code: ""
 url_pdf: ""
 url_slides: ""

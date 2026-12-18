@@ -26,7 +26,7 @@ slides: ""
 summary: "International conference"
 tags:
 - Organizational behavior
-title: "What makes you take advice? An integrated framework"
+title: "What Makes You Take Advice? An Integrated Framework"
 url_code: ""
 url_pdf: ""
 url_slides: ""

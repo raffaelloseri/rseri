@@ -28,7 +28,7 @@ summary: "International conference"
 tags:
 - Statistics
 - Convex Analysis
-title: "Generic Epigraphical Laws of Large Numbers"
+title: "Generic epigraphical laws of large numbers"
 url_code: ""
 url_pdf: ""
 url_slides: ""

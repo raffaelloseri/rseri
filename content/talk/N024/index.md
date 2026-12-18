@@ -31,7 +31,7 @@ summary: "National conference"
 tags:
 - Numerical analysis
 - Harmonic analysis
-title: "Formule di quadratura e distribuzione di punti su varietà compatte"
+title: "Formule di quadratura e distribuzioni di punti su varietà compatte"
 url_code: ""
 url_pdf: ""
 url_slides: ""
