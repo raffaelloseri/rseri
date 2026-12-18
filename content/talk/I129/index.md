@@ -3,7 +3,6 @@ abstract: "The aim is to propose a new minimum-distance estimator for the calibr
 all_day: true
 authors:
 - Mario Martinoli
-- Davide Secchi
 - admin
 date: "2018-12-14"
 date_end: "2018-12-16"

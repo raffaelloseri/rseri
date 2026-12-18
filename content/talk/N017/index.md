@@ -2,8 +2,8 @@
 abstract: ""
 all_day: true
 authors:
-- Massimo G. Colombo
 - Thomas Åstebro
+- Massimo G. Colombo
 - admin
 date: "2009-01-30"
 date_end: "2009-01-31"

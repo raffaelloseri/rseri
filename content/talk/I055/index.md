@@ -2,9 +2,9 @@
 abstract: "Studying how individuals compare quantitative stimuli is a fundamental problem often addressed through ratio estimation: individuals are asked to give estimates of the ratio of the stimuli. Several psychophysical theories (among which Stevens power-law) claim this process involves cognitive distortions. These theories result in the so-called separable representations (Narens 1996, Luce 2002), including Stevens model. We perform a psychophysical experiment in which 20 subjects answer to 90 questions concerning distance and area ratios. We conclude in favor of the separable representation model, but reject Stevens model. As a byproduct, we provide estimates of the psychophysical functions of interest."
 all_day: true
 authors:
+- admin
 - Michele Bernasconi
 - Christine Choirat
-- admin
 date: "2008-07-20"
 date_end: "2008-07-25"
 event: ICP 2008, XXIX International Congress of Psychology

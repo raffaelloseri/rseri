@@ -3,11 +3,11 @@ abstract: ""
 all_day: true
 authors:
 - Luca Brandolini
+- Giacomo Gigante
 - Christine Choirat
 - Leonardo Colzani
-- Giacomo Gigante
-- Giancarlo Travaglini
 - admin
+- Giancarlo Travaglini
 date: "2011-09-12"
 date_end: "2011-09-17"
 event: "XIX Congresso dell'Unione Matematica Italiana"

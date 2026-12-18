@@ -2,8 +2,8 @@
 abstract: ""
 all_day: true
 authors:
-- Davide Secchi
 - admin
+- Davide Secchi
 date: "2013-07-09"
 date_end: "2013-07-12"
 event: "ECP 2013, 13th European Congress of Psychology"

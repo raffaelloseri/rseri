@@ -2,8 +2,8 @@
 abstract: ""
 all_day: true
 authors:
-- Christine Choirat
 - admin
+- Christine Choirat
 date: "2012-09-19"
 date_end: "2012-09-25"
 event: "ICNAAM 2012, 10th International Conference of Numerical Analysis and Applied Mathematics"

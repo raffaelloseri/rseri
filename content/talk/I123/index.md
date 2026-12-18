@@ -2,8 +2,8 @@
 abstract: ""
 all_day: true
 authors:
-- Davide Secchi
 - admin
+- Davide Secchi
 date: "2017-09-25"
 date_end: "2017-09-29"
 event: "SSC (Social Simulation Conference) 2017"
