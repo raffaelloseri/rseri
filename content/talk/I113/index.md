@@ -1,5 +1,5 @@
 ---
-abstract: ""
+abstract: "A method was recently proposed to obtain a confidence set for the Aumann mean of a random closed set (RACS) as well as statistical tests for inclusion/exclusion of the Aumann mean with respect to a given set $C$. This framework has been extended to the case in which the set $C$ depends itself on the Aumann mean of the RACS, to test, say, rotational invariance of the Aumann mean. The proposed techniques used the bootstrap and required a preliminary discretization of the support function of the RACS through the identification of a set of directions on the unit hypersphere. This discretization severely limits the performance of the method. We investigate some alternative computational strategies using classical asymptotic theory coupled with computational techniques for the estimation of the variance matrix. Despite the bootstrap is recognized as a powerful technique, whose accuracy is generally better than asymptotic approximations, in this case it seems to be outperformed."
 all_day: true
 authors:
 - admin

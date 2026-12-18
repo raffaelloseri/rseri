@@ -1,5 +1,5 @@
 ---
-abstract: ""
+abstract: "We provide a new optimization algorithm for simulation-based models with highly irregular objective functions, like those of network or agent-based models. The approximate inexact Newton method (AINM) is based on approximating the first two derivatives of the function through a polynomial regression. We provide new general results concerning approximate Netwon methods, we extensively discuss the theoretical and computational aspects of the AINM, and support the theory by Monte Carlo experiments and two applications."
 all_day: true
 authors:
 - Mario Martinoli

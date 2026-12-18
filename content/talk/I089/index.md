@@ -1,5 +1,5 @@
 ---
-abstract: ""
+abstract: "A bootstrap method to build confidence sets for the Aumann mean of a random closed set as estimated through the Minkowski empirical mean has already been developed by the authors. The method relies on the characterization of the random closed set through its support function. The resulting confidence set is not exact but performs remarkably well in simulations. We further investigate some properties of this confidence set and, in particular, we propose an exact version of it. The performance of the new set is investigated through simulations."
 all_day: true
 authors:
 - Christine Choirat

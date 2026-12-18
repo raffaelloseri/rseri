@@ -1,5 +1,5 @@
 ---
-abstract: ""
+abstract: "We show how to build a Koksma-Hlawka inequality for the integration of Sobolev classes of functions in a general way: this has the advantage of identifying an optimal generalized discrepancy for Sobolev classes. The discrepancy for the case of functions defined on $\\mathbb{S}^2$ is identified and it is shown that it coincides with diaphonies arising in Koksma-Hlawka inequalities based on pseudodifferential operators in the spirit of Cui and Freeden for Sobolev functions on compact Riemannian manifolds."
 all_day: true
 authors:
 - Christine Choirat

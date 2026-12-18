@@ -1,5 +1,5 @@
 ---
-abstract: ""
+abstract: "A method to obtain a confidence set for the Aumann mean of a random closed set has been recently proposed. This requires the computation of a quantile of the supremum of a Gaussian stochastic process defined on the sphere. Unfortunately this distribution is not known but an approximation to it can be obtained discretizing the process along a set of directions. We analyze the error involved in this discretization using some chaining inequalities for the distribution of the supremum of a Gaussian process. Several other examples of application of the same result are considered."
 all_day: true
 authors:
 - admin
